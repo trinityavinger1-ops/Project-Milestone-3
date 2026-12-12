@@ -1,1 +1,41 @@
+<!DOCTYPE html> 
+<html lang= "en">
+  <head>
+    <meta charset = "UTF-8">
+    <meta name ="Viewport"
+      content = " width=device-width, initial-scale= 1.0">
+    <title> Quiz </title>
+  </head>
+  <body>
+    <h2> Self-Assessment Quiz</h2>
+  
+    <form id="quizForm">
+      <h4>1. Fill in the blank</h4>
+      <p> What does HTML stand for? _________________ </p>
+      <input type = "text" id= "q1">
+      <br><br> 
 
+      <h4> 2. Fill in the Blank</h4>
+      <p>Who is the person that drafted the HTML+?  ________________</p>
+      <input type="text" id=q2">
+      <br></br>
+      
+      <h4>3. Multiple Choice </h4>
+      <p>What year was the HTML prototype and web browwser created? </p>
+      <input type= "radio" name= "q2" value= "A"> 1990 <br>
+      <input type= "radio" name = "q2" value= "B"> 1993 <br>
+      <input type= "radio" name = "q2" value= "C"> 1997 <br>
+      <input type= "radio" name = "q2" value= "D"> 2000 <br>
+      <br>
+      <button type= "button" onclick= "submitQuiz()"> Submit Quiz </button>
+
+      <button type="reset"> 
+        Reset
+      </button>
+      <div id="results">
+      </div>
+    </main>
+    <script src="quiz.js">
+    </script>
+  </body>
+</html>
