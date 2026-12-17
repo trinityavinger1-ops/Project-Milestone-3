@@ -36,7 +36,7 @@ let q6 = document.querySelector("input [name="q6"]:checked");
   }
 
  let q7= document.getElementById("q7").value.toLowerCase();
-  if (q7 === "  ") {
+  if (q7 === " Structure ") {
     score++;
   }
 
