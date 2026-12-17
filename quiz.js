@@ -34,10 +34,19 @@ let q5 = document.querySelector("input [name="q5"]:checked");
   {
     score++;
   }
-  
+
+  let q7= document.getElementById("q7").value.toLowerCase();
+  if (q7 === "  ") {
+    score++;
+  }
+
+  let q8= document.getElementById("q8").value.toLowerCase();
+  if (q8 === " ") {
+    score++;
+  }
   
   document.getElementById("results").innerHTML = <h3>Your Score:
-  ${score} /3 </h3>;
+  ${score} /10 </h3>;
 }
 
 
