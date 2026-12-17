@@ -18,13 +18,13 @@ let q3 = document.querySelector("input [name="q3"]:checked");
   }
 
 let q4 = document.querySelector("input [name="q4"]:checked");
-  if answer3 && answer3.value ==== " A ")
+  if answer3 && answer3.value ==== " B ")
   {
     score++;
   }
 
 let q5 = document.querySelector("input [name="q5"]:checked");
-  if answer5 && answer5.value ==== " B ")
+  if answer5 && answer5.value ==== " A ")
   {
     score++;
   }
