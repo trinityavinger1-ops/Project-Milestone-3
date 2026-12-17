@@ -22,6 +22,18 @@ let q4 = document.querySelector("input [name="q4"]:checked");
   {
     score++;
   }
+
+let q5 = document.querySelector("input [name="q5"]:checked");
+  if answer5 && answer5.value ==== " ")
+  {
+    score++;
+  }
+
+  let q6 = document.querySelector("input [name="q6"]:checked");
+  if answer6 && answer6.value ==== " " & " ")
+  {
+    score++;
+  }
   
   
   document.getElementById("results").innerHTML = <h3>Your Score:
