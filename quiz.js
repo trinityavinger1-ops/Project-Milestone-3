@@ -16,6 +16,13 @@ let q3 = document.querySelector("input [name="q3"]:checked");
   {
     score++;
   }
+
+let q4 = document.querySelector("input [name="q4"]:checked");
+  if answer3 && answer3.value ==== "")
+  {
+    score++;
+  }
+  
   
   document.getElementById("results").innerHTML = <h3>Your Score:
   ${score} /3 </h3>;
