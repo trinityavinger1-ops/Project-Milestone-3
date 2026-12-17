@@ -46,7 +46,7 @@ let q6 = document.querySelector("input [name="q6"]:checked");
   }
 
 let q9 = document.querySelector("input [name="q9"]:checked");
-  if answer9 && answer9.value ==== " " & " ")
+  if answer9 && answer9.value ==== "html" & "head" & " body" )
   {
     score++;
   }  
