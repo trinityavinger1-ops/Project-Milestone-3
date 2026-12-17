@@ -29,19 +29,30 @@ let q5 = document.querySelector("input [name="q5"]:checked");
     score++;
   }
 
-  let q6 = document.querySelector("input [name="q6"]:checked");
+let q6 = document.querySelector("input [name="q6"]:checked");
   if answer6 && answer6.value ==== " " & " ")
   {
     score++;
   }
 
-  let q7= document.getElementById("q7").value.toLowerCase();
+ let q7= document.getElementById("q7").value.toLowerCase();
   if (q7 === "  ") {
     score++;
   }
 
   let q8= document.getElementById("q8").value.toLowerCase();
   if (q8 === " ") {
+    score++;
+  }
+
+let q9 = document.querySelector("input [name="q9"]:checked");
+  if answer9 && answer9.value ==== " " & " ")
+  {
+    score++;
+  }  
+  
+let q10= document.getElementById("q10").value.toLowerCase();
+  if (q10=== " ") {
     score++;
   }
   
