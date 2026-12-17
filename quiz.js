@@ -30,7 +30,7 @@ let q5 = document.querySelector("input [name="q5"]:checked");
   }
 
 let q6 = document.querySelector("input [name="q6"]:checked");
-  if answer6 && answer6.value ==== " CSS " & " JavaScript ")
+  if answer6 && answer6.value ==== " CSS "  " JavaScript ")
   {
     score++;
   }
@@ -46,7 +46,7 @@ let q6 = document.querySelector("input [name="q6"]:checked");
   }
 
 let q9 = document.querySelector("input [name="q9"]:checked");
-  if answer9 && answer9.value ==== "html" & "head" & " body" )
+  if answer9 && answer9.value ==== "html"  "head" " body" )
   {
     score++;
   }  
