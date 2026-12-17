@@ -41,7 +41,7 @@ let q6 = document.querySelector("input [name="q6"]:checked");
   }
 
   let q8= document.getElementById("q8").value.toLowerCase();
-  if (q8 === " ") {
+  if (q8 === " Appearance") {
     score++;
   }
 
@@ -52,7 +52,7 @@ let q9 = document.querySelector("input [name="q9"]:checked");
   }  
   
 let q10= document.getElementById("q10").value.toLowerCase();
-  if (q10=== " ") {
+  if (q10=== " Interactivity") {
     score++;
   }
   
